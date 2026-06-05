@@ -45,7 +45,6 @@ export function useQuiz() {
     currentQuestion,
     currentIndex,
     total,
-    progress,
     answers,
     isComplete: isLastQuestion && hasAnsweredCurrent,
     selectOption,
