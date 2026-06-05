@@ -8,8 +8,6 @@ export function useQuiz() {
 
   const total = questions.length;
   const currentQuestion = questions[currentIndex];
-  const progress = currentIndex / total;
-  const isComplete = answers.length === total;
 
   const selectOption = useCallback((optionId: 'A' | 'B' | 'C' | 'D') => {
     const question = questions[currentIndex];
